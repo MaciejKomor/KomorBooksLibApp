@@ -19,6 +19,7 @@ namespace BooksLibApp
         public MainWindow()
         {
             InitializeComponent();
+            BooksTreeView.ItemsSource = BookLibrary.Instance?.Books;
         }
     }
 }
